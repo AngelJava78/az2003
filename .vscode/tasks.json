@@ -1,0 +1,41 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build",
+            "command": "dotnet",
+            "type": "process",
+            "args": [
+                "build",
+                "../../.config/Code/User/workspaceStorage/f7b0cff4197b3b49dc6789b00a89b399/ms-dotnettools.csdevkit/az2003.sln",
+                "/property:GenerateFullPaths=true",
+                "/consoleloggerparameters:NoSummary;ForceNoAlign"
+            ],
+            "problemMatcher": "$msCompile"
+        },
+        {
+            "label": "publish",
+            "command": "dotnet",
+            "type": "process",
+            "args": [
+                "publish",
+                "../../.config/Code/User/workspaceStorage/f7b0cff4197b3b49dc6789b00a89b399/ms-dotnettools.csdevkit/az2003.sln",
+                "/property:GenerateFullPaths=true",
+                "/consoleloggerparameters:NoSummary;ForceNoAlign"
+            ],
+            "problemMatcher": "$msCompile"
+        },
+        {
+            "label": "watch",
+            "command": "dotnet",
+            "type": "process",
+            "args": [
+                "watch",
+                "run",
+                "--project",
+                "../../.config/Code/User/workspaceStorage/f7b0cff4197b3b49dc6789b00a89b399/ms-dotnettools.csdevkit/az2003.sln"
+            ],
+            "problemMatcher": "$msCompile"
+        }
+    ]
+}
